@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background-color 0.8s ease;
+}
+
+
+.btn-primary:hover {
+    background-color: #5572af;
+}
+
+#display-weather {
+    display: none;
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 20px rgba(99, 96, 96, 0.438);
+    padding: 30px;
+    width: 450px;
+    text-align: center;
+}
